@@ -1,0 +1,38 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+  line-height: 1.5;
+}
+
+.panel {
+  margin-block: 1.5rem;
+}
+
+.register-form,
+.admin-question-form,
+.text-answer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.question-card {
+  margin-block: 1rem;
+}
+
+.choice-option {
+  display: block;
+}
+
+#email-hint,
+#admin-options-hint {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+button {
+  margin-top: 0.75rem;
+}
