@@ -42,6 +42,6 @@ src/
 ## Declaración de uso de IA
 
 Usé Claude (Anthropic), a través de Claude Code, como asistente para reparar
-este laboratorio este README. Revisé el código, lo ejecuté  y comprobé en DevTools 
+este laboratorio y crear este README. Revisé el código, lo ejecuté  y comprobé en DevTools 
 → Accessibility el nombre accesible de cada campo y de cada pregunta. Cuando daba errores 
 usaba la IA para la corrección de los mismos
